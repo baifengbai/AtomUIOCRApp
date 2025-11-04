@@ -1,0 +1,73 @@
+<atom:Window xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:atom="using:AtomUI.Controls"
+             xmlns:local="using:AtomUIOCRApp"
+             x:Class="AtomUIOCRApp.MainWindow"
+             Title="图片OCR工具"
+             Width="1000"
+             Height="800"
+             x:DataType="local:MainWindow"
+             WindowStartupLocation="CenterScreen">
+    <Panel>
+        <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto">
+            <StackPanel Orientation="Vertical" Spacing="20" Margin="20">
+                <!-- 配置区域 -->
+                <atom:Card Header="API配置" Padding="20">
+                    <StackPanel Orientation="Vertical" Spacing="15">
+                        <StackPanel Orientation="Vertical" Spacing="5">
+                            <atom:TextBlock Text="API URL:" FontWeight="Bold" />
+                            <atom:TextBox x:Name="ApiUrlTextBox" Text="https://www.sophnet.com/api/open-apis/v1/chat/completions" 
+                                         Width="800" Watermark="请输入API URL" />
+                        </StackPanel>
+                        <StackPanel Orientation="Vertical" Spacing="5">
+                            <atom:TextBlock Text="API Key:" FontWeight="Bold" />
+                            <atom:TextBox x:Name="ApiKeyTextBox" 
+                                         Width="800" Watermark="请输入API Key" PasswordChar="*" />
+                        </StackPanel>
+                        <atom:Button x:Name="SaveConfigButton" Content="保存配置" Click="SaveConfigButton_OnClick" />
+                    </StackPanel>
+                </atom:Card>
+
+                <!-- 输入区域 -->
+                <atom:Card Header="输入区域" Padding="20">
+                    <StackPanel Orientation="Vertical" Spacing="15">
+                        <StackPanel Orientation="Vertical" Spacing="5">
+                            <atom:TextBlock Text="附加内容:" FontWeight="Bold" />
+                            <atom:TextBox x:Name="ContentTextBox" 
+                                         Width="800" Height="100" 
+                                         TextWrapping="Wrap" 
+                                         AcceptsReturn="True" 
+                                         Watermark="请输入附加内容（可选）" />
+                        </StackPanel>
+                        <StackPanel Orientation="Vertical" Spacing="5">
+                            <atom:TextBlock Text="图片选择:" FontWeight="Bold" />
+                            <StackPanel Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
+                                <atom:TextBox x:Name="ImagePathTextBox" 
+                                             Width="600" 
+                                             IsReadOnly="True" 
+                                             Watermark="请选择图片文件" />
+                                <atom:Button x:Name="SelectImageButton" Content="选择图片" Click="SelectImageButton_OnClick" />
+                            </StackPanel>
+                        </StackPanel>
+                        <Image x:Name="SelectedImage" Width="300" Height="300" Stretch="Uniform" Margin="10" />
+                        <atom:Button x:Name="ExecuteOcrButton" Content="执行OCR" Click="ExecuteOcrButton_OnClick" 
+                                    Width="200" HorizontalAlignment="Center" />  
+                    </StackPanel>
+                </atom:Card>
+
+                <!-- 结果区域 -->
+                <atom:Card Header="OCR结果" Padding="20">
+                    <atom:TextBlock x:Name="ResultTextBlock" 
+                                  Text="" 
+                                  TextWrapping="Wrap" 
+                                  Width="800" 
+                                  Height="300" 
+                                  TextAlignment="Left" />
+                </atom:Card>
+
+                <!-- 状态信息 -->
+                <atom:TextBlock x:Name="StatusTextBlock" Text="" FontSize="14" Foreground="Blue" />
+            </StackPanel>
+        </ScrollViewer>
+    </Panel>
+</atom:Window>

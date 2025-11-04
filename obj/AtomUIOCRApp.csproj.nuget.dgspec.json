@@ -1,0 +1,85 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\atomtest\\AtomUI.Samples-develop\\AtomUIOCRApp\\AtomUIOCRApp.csproj": {}
+  },
+  "projects": {
+    "D:\\atomtest\\AtomUI.Samples-develop\\AtomUIOCRApp\\AtomUIOCRApp.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\atomtest\\AtomUI.Samples-develop\\AtomUIOCRApp\\AtomUIOCRApp.csproj",
+        "projectName": "AtomUIOCRApp",
+        "projectPath": "D:\\atomtest\\AtomUI.Samples-develop\\AtomUIOCRApp\\AtomUIOCRApp.csproj",
+        "packagesPath": "C:\\Users\\34274\\.nuget\\packages\\",
+        "outputPath": "D:\\atomtest\\AtomUI.Samples-develop\\AtomUIOCRApp\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\34274\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "AtomUI": {
+              "target": "Package",
+              "version": "[5.0.1-build.3, )"
+            },
+            "Avalonia.Desktop": {
+              "target": "Package",
+              "version": "[11.3.8, )"
+            },
+            "Avalonia.Diagnostics": {
+              "target": "Package",
+              "version": "[11.3.8, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
